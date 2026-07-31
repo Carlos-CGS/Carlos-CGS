@@ -24,13 +24,15 @@
 
 ## 🚀 Sobre Mim  ![License](https://img.shields.io/github/license/Carlos-CGS/Carlos-CGS?style=flat)
 
-Sou **Desenvolvedor Full Stack em transição de carreira**, com base sólida em **Ciência de Dados (UNIVESP)** e formação técnica em **Desenvolvimento de Sistemas**, direcionando minha energia para **construção de produtos, automações e soluções escaláveis**.
+## 👋 Sobre mim
 
-Atualmente, meu portfólio é guiado por execução: **projetos práticos em Python, C#, .NET, JavaScript, React e SQL**, com foco em **boas práticas, arquitetura limpa, integração ponta a ponta e IA aplicada**. Aqui você encontra repositórios que não são “apenas estudos”, mas **entregas evolutivas**, cada projeto nasce com um objetivo, uma stack e um aprendizado mensurável.
+Sou **Coordenador de Inovação, Tecnologia e Inteligência Artificial no Grupo Guardião**, atuando na criação, desenvolvimento e implantação de **soluções digitais** voltadas à **automação de rotinas**, **integração de sistemas**, **melhoria de processos** e **transformação digital**.
 
-Sou fundador e escritor do projeto **CodeVerse**: uma jornada contínua de desenvolvimento onde publico projetos e conteúdos técnicos de forma estruturada, documentando evolução, padrões e decisões de implementação como um **laboratório vivo** de Full Stack + automação + IA.
+Minha experiência anterior na **coordenação de Segurança Privada** me proporcionou uma visão prática sobre **gestão de equipes**, **liderança**, **atendimento ao cliente** e **desafios operacionais**. Hoje, utilizo esse conhecimento para transformar problemas reais do negócio em **sistemas**, **dashboards**, **automações** e ferramentas que facilitam o trabalho das equipes.
 
-Além da tecnologia, trago bagagem real de operação: atuo em liderança e gestão de equipes, com forte orientação a processos, indicadores e melhoria contínua. Essa vivência fortalece meu diferencial: **pensar como engenheiro e executar como dono**, alinhando solução técnica com contexto de negócio.
+Também atuo como **Desenvolvedor Full Stack**, desenvolvendo projetos com **Python, C#, .NET, PHP, JavaScript, HTML, CSS, SQL, MySQL e APIs**. Além da programação, aplico **Inteligência Artificial** na análise de informações, criação de conteúdos, automação de processos e desenvolvimento de novas soluções.
+
+Aqui no GitHub, compartilho **projetos práticos**, **estudos**, **documentações** e aprendizados da minha evolução profissional. Meu objetivo é unir **tecnologia, estratégia e experiência operacional** para construir soluções simples, úteis e capazes de gerar **resultados reais**.
 
 💬 Interesses: **Full Stack | APIs | Automação | IA Aplicada | Data-Driven | Engenharia de Software | Dev Game**
 
