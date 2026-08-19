@@ -165,18 +165,7 @@ Aqui no GitHub, compartilho **projetos práticos**, **estudos**, **documentaçõ
 
 ## 📊 GitHub Estatísticas
 
-<div align="center">
-  <table>
-    <tr>
-      <td align="center">
-        <img height="180em" src="https://github-readme-stats-sigma-five.vercel.app/api?username=Carlos-CGS&show_icons=true&theme=radical&include_all_commits=true&count_private=true&hide_border=true&cache_seconds=1800" alt="Estatísticas GitHub"/>
-      </td>
-      <td align="center">
-        <img height="180em" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Carlos-CGS&layout=compact&langs_count=7&theme=radical&hide_border=true&cache_seconds=1800" alt="Linguagens mais usadas"/>
-      </td>
-    </tr>
-  </table>
-</div>
+<p align="center"><img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Carlos-CGS&theme=radical" alt="Estatísticas do GitHub"/><img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Carlos-CGS&theme=radical" alt="Linguagens mais utilizadas"/></p>
 
 <div align="center">
 <p align="center"><b>Visitantes</b></p>  
@@ -224,12 +213,3 @@ _Acredito que conhecimento compartilhado se multiplica. Cada projeto, cada linha
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-carlos--cgs-0077B5?style=social&logo=linkedin)](https://www.linkedin.com/in/carlos-cgs/)
 
 </div>
-
-
-
-
-
-
-
-
-
