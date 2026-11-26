@@ -18,6 +18,8 @@
 
 ## 🚀 Sobre Mim
 
+<div align="center">
+
 Sou **Coordenador de Inovação, Tecnologia e Inteligência Artificial no Grupo Guardião**, atuando na criação, desenvolvimento e implantação de **soluções digitais** voltadas à **automação de rotinas**, **integração de sistemas**, **melhoria de processos** e **transformação digital**.
 
 Minha experiência anterior na **coordenação de Segurança Privada** me proporcionou uma visão prática sobre **gestão de equipes**, **liderança**, **atendimento ao cliente** e **desafios operacionais**. Hoje, utilizo esse conhecimento para transformar problemas reais do negócio em **sistemas**, **dashboards**, **automações** e ferramentas que facilitam o trabalho das equipes.
@@ -28,9 +30,13 @@ Aqui no GitHub, compartilho **projetos práticos**, **estudos**, **documentaçõ
 
 💬 Interesses: **Full Stack | APIs | Automação | IA Aplicada | Data-Driven | Engenharia de Software | Dev Game**
 
+</div>
+
 ---
 
 ## 🌌 Projetos CodeVerse
+
+<div align="center">
 
 O **CodeVerse** é a minha série de projetos de longo prazo para ensinar programação na prática, com conteúdo publicado de forma contínua e aberto para a comunidade.
 
@@ -39,6 +45,8 @@ O **CodeVerse** é a minha série de projetos de longo prazo para ensinar progra
 | 🐍 **CodeVerse Python 2025** | Jornada completa em Python com artigos, códigos e projetos, dos fundamentos à recriação do JARVIS | [Repositório](https://github.com/Carlos-CGS/CodeVerse-Python2025) |
 | 🚀 **CodeVerse 2026** | Desenvolvimento e evolução de sistemas e softwares através de projetos reais, com artigos e posts quinzenais ao longo de 2026 | [Repositório](https://github.com/Carlos-CGS/CodeVerse2026) |
 | 🎓 **CodeVerse.edu** | Meu projeto em evolução e foco principal em **2027** | [Site](https://codeverse.freedev.app) |
+
+</div>
 
 ---
 
@@ -68,12 +76,16 @@ O **CodeVerse** é a minha série de projetos de longo prazo para ensinar progra
 
 ## 🎓 Formação
 
+<div align="center">
+
 | Período | Curso | Instituição | Status |
 | ------- | ----- | ----------- | ------ |
 | Ago/2023 – Ago/2027 | Bacharelado em Ciência de Dados | UNIVESP | 🔄 Em andamento |
 | Ago/2023 – Ago/2026 | Bacharelado em Tecnologia da Informação | UNIVESP | ✅ Concluído |
 | Mai/2024 – Nov/2025 | Técnico em Desenvolvimento de Sistemas | FAT Escola Técnica | ✅ Concluído |
 | Jan/2012 – Jun/2013 | Técnico em Administração | Senac-RJ | ✅ Concluído |
+
+</div>
 
 ---
 
@@ -134,6 +146,8 @@ O **CodeVerse** é a minha série de projetos de longo prazo para ensinar progra
 </details>
 </div>
 
+<div align="center">
+
 #### 📜 Certificações:
 
 | Certificação                 | Provedor   | Link                                                                                                                                                                 |
@@ -144,6 +158,8 @@ O **CodeVerse** é a minha série de projetos de longo prazo para ensinar progra
 | GitHub Certification         | GitHub     | [Visualizar](https://www.credly.com/badges/dd770403-b985-4b9a-ad14-711dce728c97/public_url)                                                                                                  |
 
 > 💡 **Dica**: Clique nos links para verificar as certificações em plataformas oficiais
+
+</div>
 
 ---
 
